@@ -1,23 +1,20 @@
 {
- "$schema": "node_modules/wrangler/config-schema.json",
- "name": "market",
- "main": "./src/worker.ts",
- "compatibility_date": "2026-02-24",
- "compatibility_flags": ["nodejs_compat"],
- "d1_databases": [
-  {
-   "binding": "DB",
-   "database_name": "us-db",
-   "database_id": "4a950cd0-d039-4fba-accb-b722a6a82038"
-  }
- ],
- "r2_buckets": [
-  {
-   "binding": "US-media",
-   "bucket_name": "usdollar"
-  }
- ],
- "triggers": {
-  "crons": ["* * * * *"]
- }
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "usstocks",
+	"main": "./src/worker.ts",
+	"compatibility_date": "2026-02-24",
+	"compatibility_flags": ["nodejs_compat"],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "usstocks-db",
+			"database_id": "180dde1d-e340-46e2-851e-9606f23352f9"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "MEDIA",
+			"bucket_name": "usstocks-media"
+		}
+	]
 }
